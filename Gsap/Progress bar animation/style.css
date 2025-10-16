@@ -1,0 +1,47 @@
+body {
+  background: #222;
+  font-family: Arial, sans-serif;
+  color: white;
+  padding: 40px;
+}
+
+.skill {
+  margin: 20px 0;
+}
+
+.skill p {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.bar {
+  background: #000;
+  border-radius: 10px;
+  overflow: hidden;
+  height: 15px;
+  width: 100%;
+  position: relative;
+}
+
+.bar span {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, orange, deeppink);
+  position: relative;
+  border-radius: 10px;
+  transition: width 2s ease;
+}
+
+.bar span::after {
+  content: attr(data-percent) '%';
+  position: absolute;
+  right: -25px;
+  top: -25px;
+  background: #ff0059;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 50%;
+  font-size: 14px;
+  box-shadow: 0 0 15px #ff0059, 0 0 30px orange;
+}

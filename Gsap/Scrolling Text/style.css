@@ -1,0 +1,55 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html, body {
+  height: 100%;
+}
+body {
+  background: #111;
+  color: #111;
+  font-family: system-ui, Arial, sans-serif;
+}
+
+/* big section so scrolling happens */
+.page1 {
+  height: 200vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.move {
+  width: 100%;
+  max-width: 100vw;
+  height: 120px;
+  background: lawngreen;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0 20px;
+  border-radius: 8px;
+}
+
+.track {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  white-space: nowrap;
+  will-change: transform;
+}
+
+.marque h1 {
+  font-size: 30px;
+  margin: 0;
+  color: #111;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+.page2 {
+  height: 100vh;
+}
